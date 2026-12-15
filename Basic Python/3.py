@@ -20,27 +20,25 @@ print()
 print("========== ПРОВЕРКА ПОКУПКИ ==========")
 
 if budget > total_price:
-    print("Покупка доступна.")
-    print("Остаток денег:", difference)
-
+  print("Покупка доступна.")
+  print("Остаток денег:", difference)
 elif budget == total_price:
-    print("Покупка доступна.")
+  print("Покупка доступна.")
    
-
 print()
 print("========== КАТЕГОРИЯ ПОКУПКИ ==========")
 
 if total_price < 1000:
-    print("Небольшая покупка.")
+  print("Небольшая покупка.")
 
 elif total_price < 5000:
-    print("Средняя покупка.")
+  print("Средняя покупка.")
 
 elif total_price <= 15000:
-    print("Крупная покупка.")
+  print("Крупная покупка.")
 
 else:
-    print("Очень крупная покупка.")
+  print("Очень крупная покупка.")
 
 print()
 print("========== ПРОВЕРКА ВОЗРАСТА ==========")
